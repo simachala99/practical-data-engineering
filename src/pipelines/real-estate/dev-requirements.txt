@@ -1,5 +1,5 @@
 #dagster dependencies
-dagster==1.5.1
+dagster==1.13.1
 dagster-pandas==0.21.1
 dagstermill
 dagster-aws==0.21.1
